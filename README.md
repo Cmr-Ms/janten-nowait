@@ -20,9 +20,11 @@ AI麻雀サイト[雀天](https://janten.net/game)の待ち時間と演出時間
 ## インストール
 
 1. ブラウザに[Tampermonkey](https://www.tampermonkey.net/)を入れます。
-2. [janten-nowait.user.js](janten-nowait.user.js)を開き、「Raw」を押します。インストール画面が出なければ、中身をコピーしてTampermonkeyの新規スクリプトに貼り付け、保存します。
+2. [Greasy Forkのページ](https://greasyfork.org/ja/scripts/613109)を開き、インストールボタンを押します。
 3. 雀天のページを再読み込みします。
 4. 雀天の設定で、対局速度を「最速」にします。
+
+GitHubから直接入れる場合は、手順2の代わりに[janten-nowait.user.js](janten-nowait.user.js)を開き、「Raw」を押します。インストール画面が出なければ、中身をコピーしてTampermonkeyの新規スクリプトに貼り付け、保存します。
 
 演出の短縮は、どの対局速度でも効きます。打牌の短縮が効くのは「最速」だけです。
 
