@@ -3,6 +3,7 @@
 // @namespace    local.janten.nowait
 // @version      2.1.0
 // @description  対局速度「最速」に残る打牌の待ち時間と、席順決め・サイコロ・和了・点数移動などの演出時間をなくす
+// @license      MIT
 // @match        https://janten.net/*
 // @run-at       document-start
 // @grant        none
